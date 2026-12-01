@@ -17,9 +17,35 @@ public class Main {
 
             int opcja = scanner.nextInt();
             switch (opcja){
-                case 1: break;
-                case 2: break;
-                case 3: break;
+                case 1:
+                    for (int i = 0; i < listaOsob.size(); i++){
+                        System.out.println(listaOsob.get(i));
+                    }
+                    break;
+                case 2:
+                    System.out.println("Wprowadz dane osoby: ");
+                    System.out.print("ID: ");
+                    int id = scanner.nextInt();
+                    System.out.print("IMIE: ");
+                    String imie = scanner.next();
+                    System.out.print("NAZWISKO: ");
+                    String nazwisko = scanner.next();
+                    System.out.print("PESEL: ");
+                    String pesel = scanner.next();
+
+                    Osoba osoba = new Osoba(id, imie, nazwisko, pesel);
+                    listaOsob.add(osoba);
+                    break;
+                case 3:
+                    System.out.print("Podaj pesel: ");
+                    String szukanyPesel = scanner.next();
+
+                    for (int i = 0; i < listaOsob.size(); i++){
+                        if (szukanyPesel.equals(listaOsob.get(i).getPesel())){
+                            System.out.println(listaOsob.get(i));
+                        }
+                    }
+                    break;
                 case 4: koniec = true;
             }
         }
