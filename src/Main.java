@@ -1,10 +1,8 @@
-
 import java.util.LinkedList;
 import java.util.Scanner;
 
 public class Main {
     public static void main(String[] args) {
-
         LinkedList<Osoba> listaOsob = new LinkedList<>();
         Scanner scanner = new Scanner(System.in);
 
@@ -22,7 +20,6 @@ public class Main {
             scanner.nextLine();
 
             switch (opcja) {
-
                 case 1:
                     if (listaOsob.isEmpty()) {
                         System.out.println("Lista osob jest pusta.");
@@ -32,7 +29,6 @@ public class Main {
                         }
                     }
                     break;
-
                 case 2:
                     System.out.println("Wprowadz dane osoby:");
 
@@ -54,7 +50,6 @@ public class Main {
 
                     System.out.println("Dodano osobe!");
                     break;
-
                 case 3:
                     System.out.print("Podaj pesel: ");
                     String szukanyPesel = scanner.nextLine();
@@ -72,7 +67,6 @@ public class Main {
                         System.out.println("Nie znaleziono osoby o podanym PESEL-u.");
                     }
                     break;
-
                 case 4:
                     koniec = true;
                     System.out.println("Koniec programu.");
