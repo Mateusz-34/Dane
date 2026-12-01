@@ -26,19 +26,20 @@ public class Main {
                     System.out.println("Wprowadz dane osoby: ");
                     System.out.print("ID: ");
                     int id = scanner.nextInt();
+                    scanner.nextLine();
                     System.out.print("IMIE: ");
-                    String imie = scanner.next();
+                    String imie = scanner.nextLine();
                     System.out.print("NAZWISKO: ");
-                    String nazwisko = scanner.next();
+                    String nazwisko = scanner.nextLine();
                     System.out.print("PESEL: ");
-                    String pesel = scanner.next();
+                    String pesel = scanner.nextLine();
 
                     Osoba osoba = new Osoba(id, imie, nazwisko, pesel);
                     listaOsob.add(osoba);
                     break;
                 case 3:
                     System.out.print("Podaj pesel: ");
-                    String szukanyPesel = scanner.next();
+                    String szukanyPesel = scanner.nextLine();
 
                     for (int i = 0; i < listaOsob.size(); i++){
                         if (szukanyPesel.equals(listaOsob.get(i).getPesel())){
